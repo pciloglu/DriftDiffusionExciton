@@ -586,7 +586,7 @@ a_X = (1 / dt) * inner(Xh, vx) * dx + D_X * inner(grad(Xh), grad(vx)) * dx \
 L_X = (1 / dt) *inner(X0 , vx) * dx + inner(G_opt , vx) * dx 
 
 
-path = "/LOCAL/cipe/results/Gummel"    
+path = "./results/Gummel"    
 filename1 = f"{path}/psi/psi.xdmf"
 file1 = XDMFFile(msh.comm, filename1, "w") 
 file1.write_mesh(msh)       

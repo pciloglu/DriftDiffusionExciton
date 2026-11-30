@@ -40,6 +40,22 @@ The code has been tested with
 python3 DD_Excition_SemiNewton.py
 ```
 
-## References
+## Citation
 
-If you use this repository, please cite our related publications.
+If you use this code in your research, please cite:
+
+> P. Çiloğlu, C. Tretmans, C. Deibel, R. MacKenzie, R. Herzog, J.-F. Pietschmann, M. Stoll,
+> *Modeling and Simulation of Device Performance in Organic Photovoltaics*,
+> arXiv:2601.05596, 2026. [https://arxiv.org/abs/2601.05596](https://arxiv.org/abs/2601.05596)
+
+```bibtex
+@misc{Ciloglu2026arXiv,
+  author        = {\c{C}ilo\u{g}lu, Pelin and Tretmans, Carmen and Deibel, Carsten and MacKenzie, Roderick and Herzog, Roland and Pietschmann, Jan-F. and Stoll, Martin},
+  title         = {Modeling and Simulation of Device Performance in Organic Photovoltaics},
+  year          = {2026},
+  eprint        = {2601.05596},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NA},
+  url           = {https://arxiv.org/abs/2601.05596}
+}
+```

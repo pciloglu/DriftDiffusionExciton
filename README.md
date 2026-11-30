@@ -1,8 +1,14 @@
 # DriftDiffusionExciton
 
-Finite element implementation of coupled Poisson, drift–diffusion, and exciton transport equations for organic photovoltaic (OPV) devices using DOLFINx.
+This repository contains the code accompanying the paper
 
-The repository contains Newton, Gummel, and Semi-Newton/Gummel solvers for simulating charge transport and exciton dynamics in organic solar cells.
+> **Modeling and Simulation of Device Performance in Organic Photovoltaics**
+> P. Çiloğlu, C. Tretmans, C. Deibel, R. MacKenzie, R. Herzog, J.-F. Pietschmann, M. Stoll
+> [arXiv:2601.05596](https://arxiv.org/abs/2601.05596)
+
+It provides a finite element implementation of the coupled Poisson, drift–diffusion, and exciton transport equations for organic photovoltaic (OPV) devices using DOLFINx, together with Newton, Gummel, and Semi-Newton/Gummel solvers. The code can be used to reproduce the numerical results of the paper.
+
+If you use this code, please cite the paper (see [Citation](#citation)).
 
 ## Features
 

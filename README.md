@@ -56,17 +56,16 @@ If you use this code in your research, please cite:
 > SIAM Journal on Scientific Computing 2026 48:6, B1037-B1064 10.1137/26M1839276 
 
 ```bibtex
-@article{doi:10.1137/26M1839276,
-author = {{\c C}ilo{\u g}lu, Pelin and Tretmans, Carmen and Deibel, Carsten and MacKenzie, Roderick and Herzog, Roland and Pietschmann, Jan-F. and Stoll, Martin},
-title = {Modeling and Simulation of Device Performance in Organic Photovoltaics},
-journal = {SIAM Journal on Scientific Computing},
-volume = {48},
-number = {6},
-pages = {B1037-B1064},
-year = {2026},
-doi = {10.1137/26M1839276},
-URL = {https://doi.org/10.1137/26M1839276},
-eprint = {https://doi.org/10.1137/26M1839276},
-abstract = { Abstract. We present a pipeline to study the device performance of organic solar cells in silico. We introduce a mathematical model that includes the dynamics of excitons as well as their dissociation at bulk heterojunctions within the nanomorphology of the active layer. This is combined with realistic morphologies that we obtain from a detailed phase-field model. To solve the coupled nonlinear system, we use a finite element discretization, robust linear solvers, and three numerical schemes: Newton, Gummel, and semi-Newton–Gummel. This allows for an efficient simulation of the complete organic photovoltaic device and results in current-voltage curves that can readily be compared to measured data. }
+@article{CilogluTretmansDeibelMacKenzieHerzogPietschmannStoll2026,
+  author        = {\c{C}ilo\u{g}lu, Pelin and Tretmans, Carmen and Deibel, Carsten and MacKenzie, Roderick and Herzog, Roland and Pietschmann, Jan-F. and Stoll, Martin},
+  title         = {Modeling and Simulation of Device Performance in Organic Photovoltaics},
+  journal       = {SIAM Journal on Scientific Computing},
+  volume        = {48},
+  number        = {6},
+  pages         = {B1037--B1064},
+  year          = {2026},
+  doi           = {10.1137/26M1839276},
+  eprint        = {2601.05596},
+  eprinttype    = {arXiv},
 }
 ```

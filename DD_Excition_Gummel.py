@@ -624,11 +624,15 @@ psi_star_solution.x.array[:] = 0.5*(np.log(N_p/N_n) + s_p-s_n + EH_p + (EH_nfa -
 #------------------------
 # Initial Cond of Electrical Potential and Fermi potentials
 #------------------------
-psi1, n1, p1, varphi_init_n, varphi_init_p = Init_Psi()
+dpsi, n_init, p_init, varphi_init_n, varphi_init_p = Init_Psi()
+
+psi1.x.array[:] = dpsi.x.array
+n1.x.array[:]   = n_init.x.array
+p1.x.array[:]   = p_init.x.array
 
 psi0.x.array[:] = psi1.x.array
-n0.x.array[:] = n1.x.array
-p0.x.array[:] = p1.x.array
+n0.x.array[:]   = n1.x.array
+p0.x.array[:]   = p1.x.array
 
 X1.x.array[:] = 0.0
 X1.x.scatter_forward()
@@ -682,8 +686,8 @@ while ViT < 10:
     #------------------------
     # Solution of Electrical Potentials
     #------------------------
-    problem_psi = LinearProblem(A_psi, b_psi, bcs=bcs_psi, petsc_options={"ksp_type": "gmres", "pc_type": "gamg",  "ksp_rtol": 1e-6, "ksp_atol": 1e-8})
-    psi1 = problem_psi.solve() 
+    problem_psi = LinearProblem(A_psi, b_psi, bcs=bcs_psi, u=psi1, petsc_options={"ksp_type": "gmres", "pc_type": "gamg",  "ksp_rtol": 1e-6, "ksp_atol": 1e-8})
+    problem_psi.solve() 
     ksp = problem_psi.solver
     gmres_iterations_psi = ksp.getIterationNumber() 
     gmres_iterations_list_psi.append(gmres_iterations_psi) 

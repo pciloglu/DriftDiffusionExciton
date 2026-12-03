@@ -185,7 +185,7 @@ def define_boundary_condition(ViT, ViB):
     dofs1T = locate_dofs_topological((W.sub(1), W1), fdim, facetsT)
     dofs2T = locate_dofs_topological((W.sub(2), W2), fdim, facetsT)
 
-    dofs0B = locate_dofs_topological((W.sub(0), W0), fdim, facetsT)
+    dofs0B = locate_dofs_topological((W.sub(0), W0), fdim, facetsB)
     dofs1B = locate_dofs_topological((W.sub(1), W1), fdim, facetsB)
     dofs2B = locate_dofs_topological((W.sub(2), W2), fdim, facetsB)
 
@@ -714,8 +714,8 @@ while ViT < 10:
     # Solution of Exciton
     #---------------------
     # Create  problem and solver
-    problem_X = LinearProblem(a_X, L_X, petsc_options={"ksp_type": "gmres", "pc_type": "gamg",  "ksp_rtol": 1e-6, "ksp_atol": 1e-8})
-    X = problem_X.solve() 
+    problem_X = LinearProblem(a_X, L_X, u=X, petsc_options={"ksp_type": "gmres", "pc_type": "gamg",  "ksp_rtol": 1e-6, "ksp_atol": 1e-8})
+    problem_X.solve() 
     ksp = problem_X.solver
     gmres_iterations = ksp.getIterationNumber() 
     gmres_iterations_list_X.append(gmres_iterations)
